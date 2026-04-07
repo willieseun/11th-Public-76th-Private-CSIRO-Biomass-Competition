@@ -81,4 +81,3 @@ To ensure biologically valid predictions, we applied the following post-processi
 
 ## 📁 Repository Structure
 * `3x6-mil.ipynb`: Training and inference code for the Model 3 (MIL Uncertainty DINOv3 7B) architecture.
-* *(Add other scripts/folders here as you upload them)*
