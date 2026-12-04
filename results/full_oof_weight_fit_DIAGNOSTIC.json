@@ -1,0 +1,60 @@
+{
+  "warning": "Full-OOF weights and scores are in-sample meta-fit diagnostics, not held-out estimates.",
+  "weights": {
+    "global_targetwise": [
+      0.42,
+      0.44,
+      0.14
+    ],
+    "global_official": [
+      0.45,
+      0.45,
+      0.1
+    ],
+    "per_target": [
+      [
+        0.33,
+        0.31,
+        0.36
+      ],
+      [
+        0.37,
+        0.38,
+        0.25
+      ],
+      [
+        0.31,
+        0.62,
+        0.07
+      ],
+      [
+        0.56,
+        0.36,
+        0.08
+      ],
+      [
+        0.25,
+        0.69,
+        0.06
+      ]
+    ]
+  },
+  "full_oof_fitting_scores": {
+    "Global (targetwise-weighted)": {
+      "mean_targetwise_r2": 0.7879744275140306,
+      "official_global_r2": 0.8478107896513505
+    },
+    "Global (official-metric)": {
+      "mean_targetwise_r2": 0.7878586258643689,
+      "official_global_r2": 0.8478979765490504
+    },
+    "Per-target": {
+      "mean_targetwise_r2": 0.7900700603888362,
+      "official_global_r2": 0.8494699173031408
+    },
+    "Per-target + constraints": {
+      "mean_targetwise_r2": 0.789709569016094,
+      "official_global_r2": 0.8494359290178746
+    }
+  }
+}

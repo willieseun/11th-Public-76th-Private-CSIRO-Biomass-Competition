@@ -1,0 +1,19 @@
+{
+  "source": "/mnt/data/csiro_experiments_1_2_results.zip",
+  "uncertainty_provenance": {
+    "view_mode": "orig_only",
+    "n": 357,
+    "heldout_fold_from_mil_folds_csv": true,
+    "warning": "These are raw uncalibrated model variances. Do not interpret coverage as calibrated or uncertainty improvement as established."
+  },
+  "evaluation": "Five meta-fold cross-fit; calibration constants estimated only on other four folds",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n": 357,
+  "caveat": "Uses original-view MIL reconstructed OOF results. OOF base models have overlapping training sets, so classical split-conformal exchangeability conditions need not hold."
+}

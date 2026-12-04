@@ -1,0 +1,222 @@
+[
+  {
+    "meta_fold": 0,
+    "train_images": 285,
+    "heldout_images": 72,
+    "train_groups": 285,
+    "heldout_groups": 72,
+    "global_targetwise_weights": [
+      0.44,
+      0.43,
+      0.13
+    ],
+    "global_official_weights": [
+      0.48,
+      0.43,
+      0.09
+    ],
+    "per_target_weights": {
+      "Dry_Clover_g": [
+        0.3,
+        0.38,
+        0.32
+      ],
+      "Dry_Dead_g": [
+        0.36,
+        0.37,
+        0.27
+      ],
+      "Dry_Green_g": [
+        0.38,
+        0.54,
+        0.08
+      ],
+      "Dry_Total_g": [
+        0.56,
+        0.36,
+        0.08
+      ],
+      "GDM_g": [
+        0.32,
+        0.66,
+        0.02
+      ]
+    }
+  },
+  {
+    "meta_fold": 1,
+    "train_images": 285,
+    "heldout_images": 72,
+    "train_groups": 285,
+    "heldout_groups": 72,
+    "global_targetwise_weights": [
+      0.41,
+      0.44,
+      0.15
+    ],
+    "global_official_weights": [
+      0.43,
+      0.45,
+      0.12
+    ],
+    "per_target_weights": {
+      "Dry_Clover_g": [
+        0.3,
+        0.33,
+        0.37
+      ],
+      "Dry_Dead_g": [
+        0.41,
+        0.41,
+        0.18
+      ],
+      "Dry_Green_g": [
+        0.28,
+        0.49,
+        0.23
+      ],
+      "Dry_Total_g": [
+        0.54,
+        0.39,
+        0.07
+      ],
+      "GDM_g": [
+        0.23,
+        0.63,
+        0.14
+      ]
+    }
+  },
+  {
+    "meta_fold": 2,
+    "train_images": 286,
+    "heldout_images": 71,
+    "train_groups": 286,
+    "heldout_groups": 71,
+    "global_targetwise_weights": [
+      0.48,
+      0.4,
+      0.12
+    ],
+    "global_official_weights": [
+      0.52,
+      0.39,
+      0.09
+    ],
+    "per_target_weights": {
+      "Dry_Clover_g": [
+        0.42,
+        0.31,
+        0.27
+      ],
+      "Dry_Dead_g": [
+        0.44,
+        0.36,
+        0.2
+      ],
+      "Dry_Green_g": [
+        0.29,
+        0.63,
+        0.08
+      ],
+      "Dry_Total_g": [
+        0.66,
+        0.27,
+        0.07
+      ],
+      "GDM_g": [
+        0.24,
+        0.7,
+        0.06
+      ]
+    }
+  },
+  {
+    "meta_fold": 3,
+    "train_images": 286,
+    "heldout_images": 71,
+    "train_groups": 286,
+    "heldout_groups": 71,
+    "global_targetwise_weights": [
+      0.43,
+      0.47,
+      0.1
+    ],
+    "global_official_weights": [
+      0.47,
+      0.47,
+      0.06
+    ],
+    "per_target_weights": {
+      "Dry_Clover_g": [
+        0.25,
+        0.28,
+        0.47
+      ],
+      "Dry_Dead_g": [
+        0.36,
+        0.44,
+        0.2
+      ],
+      "Dry_Green_g": [
+        0.38,
+        0.62,
+        0.0
+      ],
+      "Dry_Total_g": [
+        0.56,
+        0.38,
+        0.06
+      ],
+      "GDM_g": [
+        0.31,
+        0.69,
+        0.0
+      ]
+    }
+  },
+  {
+    "meta_fold": 4,
+    "train_images": 286,
+    "heldout_images": 71,
+    "train_groups": 286,
+    "heldout_groups": 71,
+    "global_targetwise_weights": [
+      0.34,
+      0.44,
+      0.22
+    ],
+    "global_official_weights": [
+      0.36,
+      0.48,
+      0.16
+    ],
+    "per_target_weights": {
+      "Dry_Clover_g": [
+        0.37,
+        0.23,
+        0.4
+      ],
+      "Dry_Dead_g": [
+        0.27,
+        0.29,
+        0.44
+      ],
+      "Dry_Green_g": [
+        0.21,
+        0.79,
+        0.0
+      ],
+      "Dry_Total_g": [
+        0.46,
+        0.38,
+        0.16
+      ],
+      "GDM_g": [
+        0.15,
+        0.76,
+        0.09
+      ]
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "view_mode": "orig_only",
+  "n": 357,
+  "heldout_fold_from_mil_folds_csv": true,
+  "warning": "These are raw uncalibrated model variances. Do not interpret coverage as calibrated or uncertainty improvement as established."
+}
