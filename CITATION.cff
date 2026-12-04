@@ -1,0 +1,26 @@
+﻿cff-version: 1.2.0
+message: "If you use this software or its accompanying experimental results, please cite this repository."
+title: "Uncertainty-Aware Multi-Target Pasture Biomass Estimation Using Heterogeneous Vision Foundation Models"
+type: software
+authors:
+  - family-names: "Alabi"
+    given-names: "William"
+    affiliation: "International Institute of Tropical Agriculture"
+  - family-names: "Smith"
+    given-names: "Evan Sinclair"
+    affiliation: "Georgia Institute of Technology"
+  - family-names: "Claes"
+    given-names: "Stefano"
+    affiliation: "Vrije Universiteit Brussel"
+repository-code: "https://github.com/willieseun/11th-Public-76th-Private-CSIRO-Biomass-Competition"
+url: "https://github.com/willieseun/11th-Public-76th-Private-CSIRO-Biomass-Competition"
+version: "1.0.0"
+keywords:
+  - pasture biomass
+  - DINOv3
+  - SigLIP
+  - multiple-instance learning
+  - predictive uncertainty
+  - state-space models
+  - precision agriculture
+abstract: "Research software and experimental results for multi-target pasture biomass estimation using heterogeneous vision foundation models, including ensemble evaluation, Ridge regression baselines, predictive uncertainty analysis and conformal calibration."
