@@ -1,26 +1,53 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "If you use this software or its accompanying experimental results, please cite this repository."
 title: "Uncertainty-Aware Multi-Target Pasture Biomass Estimation Using Heterogeneous Vision Foundation Models"
 type: software
+
 authors:
   - family-names: "Alabi"
     given-names: "William"
-    affiliation: "International Institute of Tropical Agriculture"
+    affiliation: "International Institute of Tropical Agriculture (IITA), Ibadan, Nigeria"
+    orcid: "https://orcid.org/0009-0001-6319-5461"
+
   - family-names: "Smith"
     given-names: "Evan Sinclair"
-    affiliation: "Georgia Institute of Technology"
+    affiliation: "Georgia Institute of Technology, Atlanta, GA, USA"
+
   - family-names: "Claes"
     given-names: "Stefano"
-    affiliation: "Vrije Universiteit Brussel"
+    affiliation: "Vrije Universiteit Brussel, Brussels, Belgium"
+
+  - family-names: "Uponi"
+    given-names: "John"
+    affiliation: "Department of Geography and Spatial Sciences, University of Delaware, Newark, DE, USA; International Institute of Tropical Agriculture (IITA), Ibadan, Nigeria"
+    orcid: "https://orcid.org/0009-0007-9304-8757"
+
+  - family-names: "Davis"
+    given-names: "Kyle Frankel"
+    affiliation: "Department of Geography and Spatial Sciences; Department of Plant and Soil Sciences; Data Science Institute, University of Delaware, Newark, DE, USA"
+    orcid: "https://orcid.org/0000-0003-4504-1407"
+
+  - family-names: "Alabi"
+    given-names: "Tunrayo"
+    affiliation: "International Institute of Tropical Agriculture (IITA), Ibadan, Nigeria"
+    orcid: "https://orcid.org/0000-0001-5142-6990"
+
 repository-code: "https://github.com/willieseun/11th-Public-76th-Private-CSIRO-Biomass-Competition"
+
 url: "https://github.com/willieseun/11th-Public-76th-Private-CSIRO-Biomass-Competition"
+
 version: "1.0.0"
+
 keywords:
-  - pasture biomass
+  - Pasture biomass prediction
+  - Precision agriculture
   - DINOv3
   - SigLIP
-  - multiple-instance learning
-  - predictive uncertainty
-  - state-space models
-  - precision agriculture
-abstract: "Research software and experimental results for multi-target pasture biomass estimation using heterogeneous vision foundation models, including ensemble evaluation, Ridge regression baselines, predictive uncertainty analysis and conformal calibration."
+  - Multiple-instance learning
+  - Predictive uncertainty
+  - State-space models
+  - Vision foundation models
+  - Deep ensembles
+  - Conformal calibration
+
+abstract: "Research software and supporting experimental results for uncertainty-aware multi-target pasture biomass estimation using heterogeneous vision foundation models. The repository includes DINOv3-based multiple-instance learning, multi-scale S5-DINO and S5-SigLIP architectures, heterogeneous ensemble optimisation, Ridge regression baselines, cross-fitted ensemble evaluation, predictive uncertainty analysis, selective prediction and conformal calibration."
